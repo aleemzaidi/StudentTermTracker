@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"
+        tools:ignore="ExactAlarm" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        tools:targetApi="31">
+        <activity
+            android:name="com.azaidi6.studenttermtracker.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddEditTermActivity"
+            android:label="Add/Edit Term"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.TermListActivity"
+            android:label="Terms List"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddEditCourseActivity"
+            android:label="Add/Edit Course"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.TermDetailActivity"
+            android:label="Term Details"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.CourseDetailActivity"
+            android:label="Term Details"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.CourseListActivity"
+            android:label="Course List"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddExistingCourseActivity"
+            android:label="Add Existing Course to Term"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddExistingAssessmentActivity"
+            android:label="Add Existing Course to Term"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddExistingInstructorActivity"
+            android:label="Add Existing Course to Term"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AssessmentListActivity"
+            android:label="Assessments List"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddEditAssessmentActivity"
+            android:label="Add/Edit Assessment"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.InstructorListActivity"
+            android:label="Instructors List"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity android:name="com.azaidi6.studenttermtracker.activities.AddEditInstructorActivity"
+            android:label="Add/Edit Instructor"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <receiver android:name=".helper.AlarmHelper" />
+
+        <receiver android:name=".helper.BroadcastReceiver" />
+    </application>
+
+</manifest>

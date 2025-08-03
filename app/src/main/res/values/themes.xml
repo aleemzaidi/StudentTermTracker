@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.StudentTermTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorAccent">@android:color/white</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Button.Light" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorAccent">@color/grey</item>
+    </style>
+
+    <style name="Theme.StudentTermTracker" parent="Base.Theme.StudentTermTracker" />
+</resources>
